@@ -1,0 +1,5 @@
+1,WELL,PAPER,computer
+2,SCISSORS,PAPER,user
+3,PAPER,SCISSORS,computer
+4,PAPER,SCISSORS,computer
+5,PAPER,SCISSORS,computer
