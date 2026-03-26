@@ -35,7 +35,8 @@ Each project is a standalone Java class with a `main()` method.
    java TextAnalyzer
 Repeat for any other file.
 Note: All projects use only the standard Java library (Swing for GUI). No external dependencies are required.
-📌 Project Highlights
+
+## 📌 Project Highlights
 
 Text Analyzer — Advanced text analysis: word count, unique words, sentence count, punctuation, average lengths, and top 10 most frequent words.
 Unit Converter — Supports 8 categories of units (including temperature with proper offset conversion).
@@ -46,7 +47,7 @@ ATM Simulator — Multithreaded simulation of bank operations with proper synchr
 Five in a Row — Intelligent Gomoku game where the computer uses the Minimax algorithm with Alpha-Beta pruning.
 Battleship — Full console-based Battleship game with manual ship placement for the player and adaptive AI for the computer.
 
-🛠 Technologies & Skills Demonstrated
+## 🛠 Technologies & Skills Demonstrated
 
 Java SE — Collections Framework, Regex, File I/O, Date/Time
 Swing — Building responsive graphical user interfaces
@@ -55,7 +56,7 @@ Algorithms — Minimax, Alpha-Beta Pruning, Conway's Game of Life rules
 Game Development — Event handling, AI implementation
 Object-Oriented Programming — Encapsulation, inheritance, and polymorphism
 
-📄 License
+## 📄 License
 These projects were created for educational purposes. Feel free to use the code for learning and portfolio purposes.
 
 Author: Anastasiia Kolomiiets
